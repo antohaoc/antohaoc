@@ -48,3 +48,4 @@ End-to-end training, evaluation, and deployment benchmark across **YOLOv8n**, **
 **Igor Sikorsky Kyiv Polytechnic Institute (KPI)**
 - **M.Sc.** — Automation, Computer-Integrated Technologies & Robotics (2025–2026) · Thesis: **95/100**
 - **B.Sc.** — Automation & Computer-Integrated Technologies (2021–2025) · Diploma: **89/100**
+
