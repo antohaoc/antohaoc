@@ -4,6 +4,8 @@
 
 M.Sc. in Automation, Computer-Integrated Technologies & Robotics (Igor Sikorsky Kyiv Polytechnic Institute). I build computer vision and perception pipelines (`PyTorch`, `YOLO`, `OpenCV`, `ONNX`) grounded in physical sensing, state estimation, and control (`Kalman filtering`, `INS/GNSS`, optical/CCD systems, `CAD/FEA`).
 
+Hands-on industry background: QA Test Engineer at Ajax Systems (security IoT devices), plus EV, UAV and electronics manufacturing.
+
 ---
 
 ## Featured Project
